@@ -1,3 +1,6 @@
+layout: default
+title: Dancing Cat
+
 ![Gif](./catdancing2.gif)
 
 <audio controls>
