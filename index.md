@@ -1,5 +1,9 @@
+---
 layout: default
 title: Dancing Cat
+---
+
+# Dancing Cat
 
 ![Gif](./catdancing2.gif)
 
